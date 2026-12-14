@@ -294,18 +294,18 @@
    ;; Tab Bar: bar, then inactive tabs a step up, then the active tab
    `(tab-bar ((t (:foreground ,dim-gray :background ,mode-line-background-active))))
    `(tab-bar-tab ((t (:background ,tab-active :foreground ,amber-gold :weight bold
-                                  :box (:line-width (8 . 2) :color ,tab-active)))))
+                                  :box (:line-width (14 . 2) :color ,tab-active)))))
    `(tab-bar-tab-inactive ((t (:background ,tab-inactive :foreground ,light-bronze
-                                           :box (:line-width (8 . 2) :color ,tab-inactive)))))
+                                           :box (:line-width (14 . 2) :color ,tab-inactive)))))
 
    ;; Tab Line
    `(tab-line ((t (:foreground ,dim-gray :background ,mode-line-background-active))))
    `(tab-line-tab ((t (:background ,tab-active :foreground ,light-bronze
-                                   :box (:line-width (8 . 2) :color ,tab-active)))))
+                                   :box (:line-width (14 . 2) :color ,tab-active)))))
    `(tab-line-tab-current ((t (:background ,tab-active :foreground ,amber-gold :weight bold
-                                           :box (:line-width (8 . 2) :color ,tab-active)))))
+                                           :box (:line-width (14 . 2) :color ,tab-active)))))
    `(tab-line-tab-inactive ((t (:background ,tab-inactive :foreground ,light-bronze
-                                            :box (:line-width (8 . 2) :color ,tab-inactive)))))
+                                            :box (:line-width (14 . 2) :color ,tab-inactive)))))
    `(tab-line-highlight ((t (:background ,tab-active :foreground ,goldenrod))))
    `(tab-line-close-highlight ((t (:foreground ,bright-red))))
 
