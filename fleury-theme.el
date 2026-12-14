@@ -496,11 +496,8 @@
    `(vc-dir-mark-indicator ((t (:foreground ,goldenrod :weight bold))))
    `(vc-dir-status-edited ((t (:foreground ,golden-yellow))))
    `(vc-dir-status-up-to-date ((t (:foreground ,fresh-green))))
-   `(vc-dir-status-added ((t (:foreground ,fresh-green :weight bold))))
-   `(vc-dir-status-removed ((t (:foreground ,bright-red :weight bold))))
-   `(vc-dir-status-conflict ((t (:foreground ,bright-red :weight bold :underline t))))
+   `(vc-dir-status-warning ((t (:foreground ,bright-red :weight bold))))
    `(vc-dir-status-ignored ((t (:foreground ,dim-gray))))
-   `(vc-dir-status-unregistered ((t (:foreground ,dusty-sage))))
 
    ;; Log-view
    `(log-view-file ((t (:foreground ,sky-blue :weight bold))))
@@ -539,10 +536,6 @@
    `(isearch-fail ((t (:background ,rich-black :foreground ,bright-red))))
    `(match ((t (:background ,dark-slate :foreground ,amber-gold :weight bold))))
    `(secondary-selection ((t (:background ,charcoal-gray))))
-   `(grep-context-face ((t (:foreground ,light-bronze))))
-   `(grep-error-face ((t (:foreground ,bright-red :weight bold :underline t))))
-   `(grep-hit-face ((t (:foreground ,sky-blue))))
-   `(grep-match-face ((t (:foreground ,amber-gold :weight bold))))
 
    ;; Flyspell
    `(flyspell-duplicate
@@ -566,10 +559,6 @@
    `(consult-key ((t (:foreground ,goldenrod))))
    `(consult-line-number ((t (:foreground ,line-num-fg))))
    `(consult-separator ((t (:foreground ,charcoal-gray))))
-
-   ;; Term defaults
-   `(term-default-fg-color ((t (:foreground ,light-bronze))))
-   `(term-default-bg-color ((t (:background ,rich-black))))
 
    ;; Bookmark / Eldoc
    `(bookmark-face ((t (:foreground ,amber-gold :background ,dark-slate))))
