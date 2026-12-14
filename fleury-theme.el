@@ -94,6 +94,8 @@
       (token-highlight    "#f2d357")
       (constant-green     "#6eb535")
       (junk-red           "#3A0000")
+      (tab-inactive       "#262019")
+      (tab-active         "#3a3530")
 
       (mode-line-foreground-active "#e7aa4d")
       (mode-line-background-active "#1a120b")
@@ -289,30 +291,22 @@
    `(icomplete-first-match ((t (:foreground ,amber-gold :weight bold))))
    `(icomplete-selected-match ((t (:background ,charcoal-gray-lite :foreground ,golden-yellow :weight bold))))
 
-   ;; Tab Bar
+   ;; Tab Bar: bar, then inactive tabs a step up, then the active tab
    `(tab-bar ((t (:foreground ,dim-gray :background ,mode-line-background-active))))
-   `(tab-bar-tab ((t (:background ,dark-slate
-                                   :foreground ,amber-gold
-                                   :weight bold
-                                   :box (:line-width (4 . 2) :color ,dark-slate)))))
-   `(tab-bar-tab-inactive ((t (:background ,mode-line-background-active
-                                            :foreground ,medium-gray
-                                            :box (:line-width (4 . 2) :color ,mode-line-background-active)))))
+   `(tab-bar-tab ((t (:background ,tab-active :foreground ,amber-gold :weight bold
+                                  :box (:line-width (4 . 2) :color ,tab-active)))))
+   `(tab-bar-tab-inactive ((t (:background ,tab-inactive :foreground ,light-bronze
+                                           :box (:line-width (4 . 2) :color ,tab-inactive)))))
 
    ;; Tab Line
    `(tab-line ((t (:foreground ,dim-gray :background ,mode-line-background-active))))
-   `(tab-line-tab ((t (:background ,dark-slate
-                                    :foreground ,amber-gold
-                                    :weight bold
-                                    :box (:line-width (4 . 2) :color ,dark-slate)))))
-   `(tab-line-tab-inactive ((t (:background ,mode-line-background-active
-                                             :foreground ,medium-gray
-                                             :box (:line-width (4 . 2) :color ,mode-line-background-active)))))
-   `(tab-line-tab-current ((t (:background ,dark-slate
-                                            :foreground ,amber-gold
-                                            :weight bold
-                                            :box (:line-width (4 . 2) :color ,dark-slate)))))
-   `(tab-line-highlight ((t (:foreground ,goldenrod))))
+   `(tab-line-tab ((t (:background ,tab-active :foreground ,light-bronze
+                                   :box (:line-width (4 . 2) :color ,tab-active)))))
+   `(tab-line-tab-current ((t (:background ,tab-active :foreground ,amber-gold :weight bold
+                                           :box (:line-width (4 . 2) :color ,tab-active)))))
+   `(tab-line-tab-inactive ((t (:background ,tab-inactive :foreground ,light-bronze
+                                            :box (:line-width (4 . 2) :color ,tab-inactive)))))
+   `(tab-line-highlight ((t (:background ,tab-active :foreground ,goldenrod))))
    `(tab-line-close-highlight ((t (:foreground ,bright-red))))
 
    ;; Widget Faces
